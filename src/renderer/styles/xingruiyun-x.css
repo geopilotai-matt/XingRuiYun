@@ -1,0 +1,37 @@
+/* 星锐云 X 风格主题层（2026-12-27 新增，基于 MatrixMedia 二次开发）
+   只覆写视觉，不改业务逻辑；注释 main.js 中引入即可回滚。 */
+:root{--x-bg:#fff;--x-sub:#f7f9f9;--x-hover:#eff1f1;--x-text:#0f1419;--x-muted:#536471;--x-border:#eff3f4;--x-border2:#cfd9de;--x-blue:#1d9bf0}
+:root[data-theme="dark"]{--x-bg:#000;--x-sub:#16181c;--x-hover:#181818;--x-text:#e7e9ea;--x-muted:#71767b;--x-border:#2f3336;--x-border2:#3e4144}
+:root[data-theme="light"]{--bg:#fff;--bg-soft:#f7f9f9;--card:#fff;--line:#eff3f4;--text:#0f1419;--text-2:#536471;--acc:#0f1419;--el-primary:#0f1419}
+:root[data-theme="dark"]{--bg:#000;--bg-soft:#16181c;--card:#000;--line:#2f3336;--text:#e7e9ea;--text-2:#71767b;--acc:#eff3f4;--el-primary:#eff3f4}
+body{background:var(--x-bg)!important;color:var(--x-text)!important}
+.el-button{border-radius:9999px!important;font-weight:700;box-shadow:none!important}
+.el-button--primary{background:var(--x-text)!important;border-color:var(--x-text)!important;color:var(--x-bg)!important}
+.el-button--primary:hover{opacity:.85}
+.el-card,.el-dialog{border:1px solid var(--x-border)!important;border-radius:16px!important;box-shadow:none!important;background:var(--x-bg)!important}
+.el-menu{background:transparent!important;border:none!important}
+.el-menu-item{border-radius:9999px;margin:3px 8px;color:var(--x-text)!important}
+.el-menu-item:hover{background:var(--x-hover)!important}
+.el-menu-item.is-active{background:var(--x-sub)!important;color:var(--x-text)!important;font-weight:800}
+.el-table,.el-table tr,.el-table th.el-table__cell{background:var(--x-bg)!important;color:var(--x-text)!important}
+.el-table td.el-table__cell,.el-table th.el-table__cell.is-leaf{border-bottom:1px solid var(--x-border)!important}
+.el-input__inner,.el-textarea__inner{border-radius:12px!important;border-color:var(--x-border2)!important;background:var(--x-bg)!important;color:var(--x-text)!important}
+.el-tabs__active-bar{background:var(--x-blue)!important;height:3px;border-radius:3px}
+.el-tabs__item.is-active,.el-tabs__item:hover{color:var(--x-text)!important;font-weight:700}
+.navbar-header-fixed{border-bottom:1px solid var(--x-border);background:var(--x-bg)}
+.sidebar-panel{border-right:1px solid var(--x-border)}
+.xry-brand{display:flex;align-items:center;gap:10px;padding:10px 14px;font-weight:800;font-size:18px;color:var(--x-text);white-space:nowrap}
+.xry-brand img{width:34px;height:34px;border-radius:50%}
+.xry-brand small{display:block;font-size:11px;color:var(--x-muted);font-weight:400}
+.xry-overview{max-width:920px;margin:0 auto;padding:18px}
+.xry-cover{height:150px;border-radius:16px;background:linear-gradient(135deg,#071126,#0b2a5b 55%,#0ea5e9);position:relative;overflow:hidden}
+.xry-profile{display:flex;gap:16px;align-items:flex-end;margin:-42px 18px 0;position:relative}
+.xry-avatar{width:92px;height:92px;border-radius:50%;border:4px solid var(--x-bg);background:#071126;cursor:pointer;object-fit:cover}
+.xry-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.xry-kpi{border:1px solid var(--x-border);border-radius:16px;padding:14px;background:var(--x-bg)}
+.xry-kpi b{font-size:22px;display:block}.xry-kpi span{color:var(--x-muted);font-size:12px}
+.xry-platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.xry-platform{border:1px solid var(--x-border);border-radius:16px;padding:14px;text-align:center;cursor:pointer;background:var(--x-bg)}
+.xry-platform:hover{background:var(--x-hover)}
+.xry-dot{width:46px;height:46px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+@media(max-width:900px){.xry-kpis,.xry-platforms{grid-template-columns:repeat(2,1fr)}}
