@@ -68,5 +68,22 @@ sizes = [(16,16),(24,24),(32,32),(40,40),(48,48),(64,64),(96,96),(128,128),(256,
 im.save(ico, format='ICO', sizes=sizes, bitmap_format='bmp')
 print('wrote', ico)
 `;
-execFileSync("python3", ["-c", script], { stdio: "inherit" });
+let regenerated = false;
+for (const cmd of ["python3", "python", "py"]) {
+  try {
+    execFileSync(cmd, ["-c", script], { stdio: "inherit" });
+    regenerated = true;
+    break;
+  } catch (e) {
+    console.warn(`[build-ico] ${cmd} unavailable or Pillow missing, trying next`);
+  }
+}
+if (!regenerated) {
+  if (fs.existsSync(ICO) && readIcoSizes(ICO).length > 0) {
+    console.warn("[build-ico] cannot regenerate ICO, keeping existing icon.ico");
+    process.exit(0);
+  }
+  console.error("[build-ico] no Python/Pillow and no usable icon.ico");
+  process.exit(1);
+}
 console.log(`[build-ico] regenerated (${readIcoSizes(ICO).length} sizes)`);
