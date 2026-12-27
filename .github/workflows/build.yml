@@ -1,0 +1,34 @@
+name: Build XingRuiYun Windows
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20.15.1"
+      - name: Restore binary icons from base64
+        run: node scripts/restore-assets.js
+      - name: Rewrite lockfile to official registry
+        shell: bash
+        run: sed -i.bak 's|https://registry.npmmirror.com|https://registry.npmjs.org|g' yarn.lock
+      - name: Install dependencies
+        env:
+          ELECTRON_MIRROR: https://github.com/electron/electron/releases/download/
+        run: yarn
+      - name: Build Electron app (Windows NSIS)
+        run: yarn build
+      - name: Upload Windows installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: XingRuiYun-windows-installer
+          path: build/XingRuiYun-*-win-*.exe
+          if-no-files-found: error
