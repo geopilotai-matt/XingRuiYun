@@ -1,0 +1,74 @@
+[
+  {
+    "path": "lib/icons/icon.ico",
+    "file": "lib__icons__icon.ico.b64"
+  },
+  {
+    "path": "lib/icons/icon.png",
+    "file": "lib__icons__icon.png.b64"
+  },
+  {
+    "path": "lib/icons/installerHeader.bmp",
+    "file": "lib__icons__installerHeader.bmp.b64"
+  },
+  {
+    "path": "lib/icons/installerSidebar.bmp",
+    "file": "lib__icons__installerSidebar.bmp.b64"
+  },
+  {
+    "path": "src/renderer/assets/404_images/404.png",
+    "file": "src__renderer__assets__404_images__404.png.b64"
+  },
+  {
+    "path": "src/renderer/assets/404_images/404_cloud.png",
+    "file": "src__renderer__assets__404_images__404_cloud.png.b64"
+  },
+  {
+    "path": "src/renderer/assets/i1.png",
+    "file": "src__renderer__assets__i1.png.b64"
+  },
+  {
+    "path": "src/renderer/assets/i2.png",
+    "file": "src__renderer__assets__i2.png.b64"
+  },
+  {
+    "path": "src/renderer/assets/icon.png",
+    "file": "src__renderer__assets__icon.png.b64"
+  },
+  {
+    "path": "src/renderer/assets/mac1.png",
+    "file": "src__renderer__assets__mac1.png.b64"
+  },
+  {
+    "path": "src/renderer/assets/mac2.png",
+    "file": "src__renderer__assets__mac2.png.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/bjh.png",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__bjh.png.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/blbl.jpeg",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__blbl.jpeg.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/dy.png",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__dy.png.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/ks.png",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__ks.png.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/sph.png",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__sph.png.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/tt.png",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__tt.png.b64"
+  },
+  {
+    "path": "src/renderer/layout/components/Sidebar/ptcion/xhs.png",
+    "file": "src__renderer__layout__components__Sidebar__ptcion__xhs.png.b64"
+  }
+]
